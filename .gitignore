@@ -22,3 +22,7 @@ Outputs/09_scored_observations.csv
 dist/
 *.Zip
 *.zip
+
+# --- local agent tooling (links into .venv; not portable) ---
+.agents/
+.claude/

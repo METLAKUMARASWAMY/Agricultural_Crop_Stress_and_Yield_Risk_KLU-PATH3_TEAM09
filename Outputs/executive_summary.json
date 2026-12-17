@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17T14:24:06",
+  "generated": "2026-12-17T16:17:38",
   "data_sha256_16": "0c1a79ccaa5eb861",
   "delivered_objects": 500000,
   "unique_observations": 490000,
@@ -29,12 +29,14 @@
   "queue_recall": 0.26346479124009614,
   "cost_per_1k_product": 10726.946995593262,
   "cost_per_1k_random": 12405.526955232484,
-  "cost_per_1k_best_rule": 10800.749557267,
+  "cost_per_1k_best_rule": 10763.84827643013,
   "cost_per_1k_no_visits": 13878.752934393147,
+  "best_rule_name": "low 3-day soil moisture",
+  "best_rule_ci_name": "low 3-day soil moisture",
   "cost_per_1k_perfect": 5046.126601046086,
   "cost_diff_vs_rule_ci": [
-    -77.06248687310081,
-    -8.532799781684218
+    -73.24264631896358,
+    4.612114063766785
   ],
   "share_of_achievable_saving": 0.228086512331723,
   "yield_mae_hurdle": 4.17266261026719,
@@ -47,7 +49,9 @@
   "temporal_cut_date": "2026-02-05",
   "tuning_verdict": "Best tuned LightGBM differs from logistic regression by +3.3 per 1,000 (1 SE = 24.2). Within noise, so the simpler model stays.",
   "saving_15_to_20_per_1k": 851.7771096742308,
-  "conditions": [],
+  "conditions": [
+    "Ranking lift over the low 3-day soil moisture rule is not statistically secure: keep the rule as the documented fallback and run model vs rule side by side in the pilot"
+  ],
   "cost_diff_vs_prior_ci": [
     -1746.4872744579648,
     -1589.965275776022
@@ -58,17 +62,17 @@
   "top_group_stress": 0.34748196738978643,
   "low_group": "Warm, low rain",
   "low_group_stress": 0.16530033345627382,
-  "decision": "RELEASE \u2014 limited pilot as a decision-support triage queue",
+  "decision": "RELEASE WITH CONDITIONS \u2014 limited pilot as a decision-support triage queue",
   "queue_cutoff_risk": 0.3576001454610145,
   "break_even_risk": 0.078125,
   "run_log": {
-    "load_seconds": 2.7,
-    "clean_seconds": 6.3,
-    "reconcile_seconds": 8.1,
-    "feature_seconds": 12.3,
-    "final_risk_fit_seconds": 1.0,
-    "risk_predict_per_100k_seconds": 0.021,
+    "load_seconds": 2.8,
+    "clean_seconds": 6.2,
+    "reconcile_seconds": 8.0,
+    "feature_seconds": 12.5,
+    "final_risk_fit_seconds": 0.9,
+    "risk_predict_per_100k_seconds": 0.03,
     "yield_fit_seconds": 3.6,
-    "crossfit_seconds": 64.6
+    "crossfit_seconds": 63.7
   }
 }

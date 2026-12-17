@@ -1,7 +1,8 @@
 # UC04 Crop Stress & Yield Risk — Sponsor Report
 
-**Decision: RELEASE — limited pilot as a decision-support triage queue.**
+**Decision: RELEASE WITH CONDITIONS — limited pilot as a decision-support triage queue.**
 
+* Condition: Ranking lift over the low 3-day soil moisture rule is not statistically secure: keep the rule as the documented fallback and run model vs rule side by side in the pilot
 
 ## 1. What we can trust
 * 500,000 delivered objects → **490,000 eligible observations** (19,600 plots × 25 days). 10,000 objects are outside the decision view: repeat or conflicting deliveries of records we already hold (0 observations unresolved).
@@ -18,8 +19,8 @@
 ## 3. How good is it on unseen plots?
 * Held-out plots (never used for training or tuning): ROC-AUC **0.672**, PR-AUC 0.362 (base rate 23.1%), calibration error 0.003.
 * In the queue, **40.7% of visits find a stress event**, against 23.1% at random. The queue catches 26.3% of all events; a 15 % queue cannot catch most events when about 23 % of observations have one.
-* Cost per 1,000 observations: product **10,727** vs best simple rule 10,801, random 12,406, no visits 13,879, perfect foresight 5,046. The product achieves **23%** of the saving that perfect knowledge would allow within this capacity.
-* Against the best one-number rule (lowest 3-day canopy index first), the 90 % CI of the cost difference is [-77.1, -8.5] per 1,000. The model is better, but only by a small margin.
+* Cost per 1,000 observations: product **10,727** vs best one-number rule (low 3-day soil moisture) 10,764, random 12,406, no visits 13,879, perfect foresight 5,046. The product achieves **23%** of the saving that perfect knowledge would allow within this capacity.
+* Against the best one-number rule on held-out plots (low 3-day soil moisture, lowest first), the 90 % CI of the cost difference is [-73.2, 4.6] per 1,000. **The ranking advantage over this rule is small and not statistically secure.** The model's added value is calibrated risk, a yield-loss magnitude, explanations and an explicit uncertain state, none of which a one-number rule provides.
 * Expected yield loss: MAE 4.17 pts vs 4.63 for a constant. Loss-if-stress 80 % ranges cover 79.8% of held-out stress events. The unconditional range covers 90.2% overall, but only 57.5% when stress occurred, so it is not used for decisions.
 * **Over time:** trained only on readings up to 2026-02-05 and tested on later dates of unseen plots, AUC is 0.671 (vs 0.671 without the time shift).
   *Source: `06_heldout_risk_metrics.csv`, `06b_temporal_check.csv`, `07_yield_loss_metrics.csv`, `10_policy_comparison_heldout.csv`.*
@@ -35,7 +36,7 @@
   *Source: `08_group_profiles.csv`, `08_plot_groups.csv`.*
 
 ## 6. Recommendation
-1. Pilot the daily 15 % queue as a **triage aid** for field reviews. Track realised stress events at visited plots, and score the 3-day-canopy rule alongside it so the pilot shows whether the model's ranking beats the rule.
+1. Pilot the daily 15 % queue as a **triage aid** for field reviews. Track realised stress events at visited plots, and score the low 3-day soil moisture rule alongside it so the pilot shows whether the model's ranking beats the rule.
 2. Treat "uncertain" records as **verify on site**. Fix soil and canopy sensor gaps first: they drive most uncertainty and most of the signal.
 3. Defer image models and note text mining until they show added value; keep quarantining note text.
 4. Do not use this output to diagnose disease, prescribe treatment or claim that visits reduce losses. That needs a controlled field trial.

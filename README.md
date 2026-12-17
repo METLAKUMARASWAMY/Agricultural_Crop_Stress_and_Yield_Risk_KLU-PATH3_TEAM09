@@ -45,4 +45,3 @@ streamlit run Dashboard/app.py
 8. **Failure & readiness.** End-to-end input-failure tests, speed and cost comparison, error investigation, and a release/defer decision against criteria fixed in advance.
 
 The headline results are in `Outputs/sponsor_report.md` and on the dashboard's **Executive view**.
-i mean# HUB-B9
