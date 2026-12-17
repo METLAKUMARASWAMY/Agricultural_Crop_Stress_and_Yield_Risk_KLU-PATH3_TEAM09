@@ -1,0 +1,42 @@
+field,defect,delivered_objects,share_of_deliveries,treatment
+record_id,repeat delivery of an existing record_id,10000,0.02,collapse to one canonical observation (§3.2)
+observed_at,conflicting_delivery,2000,0.004,drop the conflicting copy; keep the clean copy of the same record_id
+observed_at,unknown,3590,0.00718,repair from plot sequence + growth_day only when both agree
+observed_at,invalid_clock,3714,0.007428,repair from plot sequence + growth_day only when both agree
+observed_at,ambiguous_format,3666,0.007332,dd/mm vs mm/dd not trusted; repair from plot sequence + growth_day only when both agree
+farm_id,invalid value 'G99',3690,0.00738,repair from the plot's single valid farm (plot master data)
+farm_id,invalid value 'unknown',3669,0.007338,repair from the plot's single valid farm (plot master data)
+farm_id,invalid value '',3662,0.007324,repair from the plot's single valid farm (plot master data)
+crop_type,casing / whitespace noise,7366,0.014732,normalise (strip + lower-case)
+crop_type,UNKNOWN,3657,0.007314,repair from the plot's single valid crop
+soil_moisture_pct,missing_token,3629,0.007258,treated as missing evidence
+soil_moisture_pct,ok_string,2244,0.004488,numeric string parsed
+soil_moisture_pct,sentinel_999999,2196,0.004392,sentinel treated as missing evidence
+soil_moisture_pct,comma_decimal_repaired,2175,0.00435,decimal comma converted
+soil_moisture_pct,null,551,0.001102,treated as missing evidence
+air_temperature_c,sentinel_999999,2294,0.004588,sentinel treated as missing evidence
+air_temperature_c,comma_decimal_repaired,2198,0.004396,decimal comma converted
+air_temperature_c,ok_string,2187,0.004374,numeric string parsed
+air_temperature_c,missing_token,1622,0.003244,treated as missing evidence
+air_temperature_c,null,538,0.001076,treated as missing evidence
+rainfall_mm,ok_string,2428,0.004856,numeric string parsed
+rainfall_mm,sentinel_999999,2204,0.004408,sentinel treated as missing evidence
+rainfall_mm,comma_decimal_repaired,1948,0.003896,decimal comma converted
+rainfall_mm,missing_token,1550,0.0031,treated as missing evidence
+rainfall_mm,null,527,0.001054,treated as missing evidence
+canopy_index,ok_string,2234,0.004468,numeric string parsed
+canopy_index,sentinel_999999,2170,0.00434,sentinel treated as missing evidence
+canopy_index,comma_decimal_repaired,2154,0.004308,decimal comma converted
+canopy_index,missing_token,1658,0.003316,treated as missing evidence
+canopy_index,null,586,0.001172,treated as missing evidence
+growth_day,ok_string,4512,0.009024,numeric string parsed
+growth_day,sentinel_999999,2255,0.00451,sentinel treated as missing evidence
+growth_day,missing_token,1674,0.003348,treated as missing evidence
+growth_day,null,537,0.001074,treated as missing evidence
+canopy_patch,corrupt_ragged,11226,0.022452,visual evidence marked missing
+canopy_patch,absent,391068,0.782136,visual evidence missing (normal)
+field_note,instruction-like text (prompt injection),5404,0.010808,"quarantined: shown as data, never obeyed or used (§4)"
+field_note,empty / NA,5529,0.011058,no text evidence
+stress_event_next_7d,text_mapped,3677,0.007354,yes/no mapped to 1/0
+stress_event_next_7d,invalid_value,1802,0.003604,excluded from training and evaluation only (still scored)
+stress_event_next_7d,missing,1833,0.003666,excluded from training and evaluation only (still scored)

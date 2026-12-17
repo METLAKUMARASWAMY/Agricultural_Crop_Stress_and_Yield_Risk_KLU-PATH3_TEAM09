@@ -1,0 +1,17 @@
+level,criterion,met,evidence
+Critical,Beats an un-ranked queue on held-out cost (90 % CI of difference below 0),True,"Δcost/1k CI [-1746, -1590]"
+Important,Beats the best one-number rule on held-out cost (90 % CI of difference below 0),True,"Δcost/1k CI [-77.1, -8.5]"
+Critical,Risk is calibrated on unseen plots (ECE ≤ 0.02),True,ECE 0.0031
+Critical,Capacity compliance (≤ 15 % overall and every day),True,"14.996% overall, max day 15.000%"
+Critical,Hidden instructions in notes have zero effect,True,max |Δrisk| = 0 with 100 % injected notes
+Critical,"Re-delivery, timestamp, decimal and identity defects are absorbed",True,"invariance tests identical; timestamp test: 0 wrong dates, 137 left unresolved (no second source)"
+Critical,Uncertain state visible on every record,True,10.4% of eligible flagged uncertain
+Important,Holds up on future dates (train early → test late AUC drop ≤ 0.02),True,AUC 0.671 vs 0.671 same-period
+Information,A tuned LightGBM would not change the model choice,True,"Best tuned LightGBM differs from logistic regression by +3.3 per 1,000 (1 SE = 24.2). Within noise, so the simpler model stays."
+Important,Sensor outages degrade gracefully (still better than random),True,see 11_robustness_tests.csv
+Important,Loss-if-stress interval coverage within ±3 pts of 80 %,True,79.8% on stressed held-out records
+Information,Unconditional yield interval coverage (zero-inflated target),False,"90.2% overall, 57.5% when stress occurred"
+Important,Expected-loss ranking beats constant baseline (MAE),True,4.17 vs 4.63
+Information,Images earn their place,False,no lift beyond sensors; not required by the product
+Information,Notes earn their place,False,no predictive value; kept only as quarantined context
+Decision,RELEASE — limited pilot as a decision-support triage queue,True,image model and note NLP deferred; no diagnosis or treatment claims

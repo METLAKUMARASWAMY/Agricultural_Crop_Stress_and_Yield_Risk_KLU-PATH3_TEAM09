@@ -1,0 +1,10 @@
+config,cost_per_1k,cost_sd,vs_logreg_per_1k
+Logistic regression (reference),10774.524817584002,41.84734829518589,0.0
+"LightGBM num_leaves=127, learning_rate=0.02, n_estimators=200, min_child_samples=50, colsample_bytree=0.6, reg_lambda=5.0",10777.819244083546,51.48541647235278,3.294426499543988
+"LightGBM num_leaves=127, learning_rate=0.02, n_estimators=400, min_child_samples=800, colsample_bytree=0.6, reg_lambda=5.0",10778.91738625006,57.36859393054171,4.392568666056832
+"LightGBM num_leaves=63, learning_rate=0.02, n_estimators=800, min_child_samples=200, colsample_bytree=0.8, reg_lambda=1.0",10793.193234414748,72.29655882244107,18.668416830745628
+"LightGBM num_leaves=15, learning_rate=0.05, n_estimators=800, min_child_samples=50, colsample_bytree=0.8, reg_lambda=0.0",10796.487660914288,71.76901442948116,21.962843330285978
+"LightGBM num_leaves=127, learning_rate=0.02, n_estimators=800, min_child_samples=200, colsample_bytree=0.6, reg_lambda=0.0",10818.175968702948,65.061108752218,43.65115111894556
+"LightGBM num_leaves=63, learning_rate=0.05, n_estimators=400, min_child_samples=800, colsample_bytree=0.8, reg_lambda=0.0",10822.568537369007,55.824231513541285,48.043719785004214
+"LightGBM num_leaves=63, learning_rate=0.05, n_estimators=400, min_child_samples=800, colsample_bytree=1.0, reg_lambda=5.0",10840.687883116494,74.25331996409079,66.1630655324916
+"LightGBM num_leaves=127, learning_rate=0.05, n_estimators=800, min_child_samples=800, colsample_bytree=0.8, reg_lambda=5.0",10955.718275058874,62.984244715362856,181.19345747487205

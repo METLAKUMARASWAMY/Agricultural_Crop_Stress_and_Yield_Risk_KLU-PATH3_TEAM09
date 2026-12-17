@@ -1,0 +1,14 @@
+,str,int,null,float,n_distinct
+record_id,500000,0,0,0,490000
+plot_id,500000,0,0,0,19600
+farm_raw,500000,0,0,0,11
+crop_raw,500000,0,0,0,10
+observed_at_raw,500000,0,0,0,68
+field_note_raw,500000,0,0,0,10
+stress_raw,7273,490894,1833,0,5
+yield_loss_raw,0,0,0,500000,21731
+soil_moisture_pct_raw,8048,2196,551,489205,40100
+air_temperature_c_raw,6007,2294,538,491161,26707
+rainfall_mm_raw,5926,51635,527,441912,31788
+canopy_index_raw,6046,2210,586,491158,10206
+growth_day_raw,6186,493277,537,0,122

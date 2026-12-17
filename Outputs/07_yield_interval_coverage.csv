@@ -1,0 +1,5 @@
+interval,coverage_target,coverage,mean_width_pct_points
+Unconditional yield loss (all held-out),0.8,0.9016000164737861,10.845767294148773
+Unconditional — when stress occurred,,0.5746016202261195,13.654718349598594
+Unconditional — no stress,,1.0,10.000500954148562
+Loss if stress occurs (stressed held-out),0.8,0.7975607584794802,9.116717847738597

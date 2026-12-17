@@ -1,0 +1,24 @@
+# --- environment ---
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+
+# --- organiser-supplied data (not redistributed; see README "Data") ---
+UC04_Agriculture_Unclean_500k.json
+UC04_Agriculture_Unclean_500k.json.zip
+*.pdf
+
+# --- earlier attempt, kept locally only ---
+_archive_previous_attempt/
+Manthan_2_0.ipynb
+
+# --- large regenerable outputs (re-created by the notebook; compact Parquet copies are committed) ---
+Outputs/01_reconciliation_ledger.csv
+Outputs/09_scored_observations.csv
+
+# --- hackathon package build artefacts ---
+dist/
+*.Zip
+*.zip

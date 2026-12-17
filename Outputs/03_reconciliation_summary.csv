@@ -1,0 +1,14 @@
+metric,count,share_of_eligible
+eligible observations,490000,1.0
+event time recorded,479216,0.9779918367346939
+event time repaired (2 sources agree),10784,0.02200816326530612
+farm repaired from plot,10795,0.022030612244897958
+crop repaired from plot,3595,0.007336734693877551
+growth_day derived from trusted date,4349,0.008875510204081633
+evidence level: complete,472787,0.9648714285714286
+evidence level: partial (non-key sensor missing),8585,0.017520408163265305
+evidence level: weak (soil moisture or canopy missing),8628,0.017608163265306124
+with valid 8x8 canopy patch,95823,0.19555714285714285
+trainable label,485657,0.9911367346938775
+label invalid / missing,3565,0.0072755102040816325
+label conflict (no stress but loss > 0),778,0.0015877551020408163
